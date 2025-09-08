@@ -39,8 +39,8 @@ This repository contains two SQL mini projects demonstrating database creation, 
 ---
 
 ## Author
-**Your Name**  
-[LinkedIn](#) • [GitHub](https://github.com/yourusername)
+**Parinaaz Ansari** 
+[GitHub](https://github.com/Parinaaz794)
 
 ---
 
